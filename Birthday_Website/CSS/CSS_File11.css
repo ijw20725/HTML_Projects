@@ -63,5 +63,26 @@ h1, h2, h3, h4, p {
 	border-radius: 10px;
 }
 
-.gift-img:hover {
-	background-image: url("../Images/happy.gif");}
+#gift-img-happy:hover {
+	background-image: url("../Images/happy.gif");
+}
+
+#gift-img-lit:hover {
+	background-image: url("../Images/dancing.gif");
+}
+
+#gift-img-genius:hover {
+	background-image: url("../Images/genius.gif");
+}
+
+#gift-img-badass:hover {
+	background-image: url("../Images/badass.gif");
+}
+
+#gift-img-cheers:hover {
+	background-image: url("../Images/cheers.gif");
+}
+
+#gift-img-cheers {
+	height: 200px;
+}
